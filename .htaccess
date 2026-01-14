@@ -1,0 +1,12 @@
+# Забрана за достъп до конфигурационни файлове
+<FilesMatch "^(config\.php|database\.sql)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Скриване на списък с файлове в директории
+Options -Indexes
+
+# UTF-8 кодиране
+AddDefaultCharset UTF-8
+
